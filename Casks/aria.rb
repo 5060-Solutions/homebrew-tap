@@ -5,14 +5,12 @@ cask "aria" do
   url "https://github.com/5060-Solutions/aria/releases/download/v#{version}/Aria_#{version}_universal.dmg"
   name "Aria"
   desc "SIP softphone"
-  homepage "https://aria-softphone.com"
+  homepage "https://aria-softphone.com/"
 
   livecheck do
     url :url
     strategy :github_latest
   end
-
-  depends_on macos: ">= :catalina"
 
   app "Aria.app"
 
