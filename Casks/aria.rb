@@ -12,6 +12,8 @@ cask "aria" do
     strategy :github_latest
   end
 
+  depends_on :macos
+
   app "Aria.app"
 
   zap trash: [
