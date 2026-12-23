@@ -1,6 +1,6 @@
 cask "aria" do
-  version "0.8.13"
-  sha256 "f26d457b0eeb28b32b07f9d7b22bd563e475c1fcaa897716a05d301e0817b3ec"
+  version "0.8.15"
+  sha256 "51ce0990a405910526cc25e14a866aa71cf262fa184c780745f0e0ee10c9fa99"
 
   url "https://github.com/5060-Solutions/aria/releases/download/v#{version}/Aria_#{version}_universal.dmg"
   name "Aria"
